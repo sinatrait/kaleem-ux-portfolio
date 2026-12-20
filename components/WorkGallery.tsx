@@ -22,7 +22,7 @@ const externalProjects = [
     category: "Client Projects" as const,
     description: "Enterprise IT, agentic AI and software solutions website.",
     href: "https://www.datapointtech.com/",
-    ownership: "Client project — project responsibility requires confirmation",
+    ownership: "Client project",
   },
   {
     name: "Waliya",
@@ -43,7 +43,7 @@ const externalProjects = [
     category: "Client Projects" as const,
     description: "Industrial PTFE manufacturing website for products and enquiry journeys.",
     href: "https://svf-polymers-v2.vercel.app/",
-    ownership: "Client project — project responsibility requires confirmation",
+    ownership: "Client project",
   },
 ];
 

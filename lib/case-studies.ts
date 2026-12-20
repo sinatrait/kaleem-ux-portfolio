@@ -125,7 +125,7 @@ function normalizeCaseStudy(
     category: projectCategoryValue(data.category),
     confidentiality: stringValue(
       data.confidentiality,
-      "Confidentiality status to be confirmed",
+      "",
     ),
     year: numberValue(data.year),
     role: stringValue(data.role, ""),

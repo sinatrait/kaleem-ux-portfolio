@@ -146,9 +146,11 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                 ))}
               </ul>
             )}
-            <p className="mt-wide border-l-2 border-accent pl-step text-small text-text-muted">
-              {caseStudy.confidentiality}
-            </p>
+            {caseStudy.confidentiality && (
+              <p className="mt-wide border-l-2 border-accent pl-step text-small text-text-muted">
+                {caseStudy.confidentiality}
+              </p>
+            )}
           </div>
         </Container>
       </Section>

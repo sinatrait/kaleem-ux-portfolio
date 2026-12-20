@@ -1,69 +1,154 @@
 ---
-title: "AI Quote Generation"
-client: "SOULAX (formerly Citridot Solutions)"
+title: "AI-Powered Quote Generation"
+client: "Enterprise Manufacturing Client"
 category: "Enterprise Employment"
-role: "Specialist UX Designer"
-summary: "A user-friendly AI quote-generation workflow that simplifies complex, multi-variable financial processes."
+role: "UX Design Lead — AI Quote Generation"
+summary: "Transforming a complex enterprise quoting workflow through conversational AI, transparent pricing and human-controlled approval."
 tags:
-  - Enterprise SaaS
-  - Finance
-  - AI-assisted workflows
-coverImage: "/casestudies/Quote%20generation/Smurfit%20Westrock%20AI%20Assist.png"
-coverAlt: "AI quote assistant interface with a prompt field and quote workflow"
+  - Enterprise UX
+  - Conversational AI
+  - Human-AI interaction
+  - Pricing transparency
+coverImage: "/casestudies/AI%20Quote%20Generation/request-intake.png"
+coverAlt: "Anonymised AI quote assistant requesting customer, RFQ and specification information"
 featured: true
 order: 2
+metrics:
+  - label: "Previous average turnaround"
+    value: "5 working days"
+  - label: "Production average turnaround"
+    value: "≈15 minutes"
+  - label: "Approximate turnaround reduction"
+    value: "≈99.3%"
 draft: false
+confidentiality: "Production work for an enterprise manufacturing client. Original customer identity, branding and commercial information are not disclosed. Portfolio visuals are anonymised or recreated from the approved product experience."
 ---
 
-## Context
+## Executive overview
 
-At SOULAX, I designed UX for an AI-assisted quote-generation product. The workflow is built around a practical starting point for sales and operations teams: provide customer and request-for-quote details, or attach a CAD or specification file, then work with the generated quote and its underlying assumptions.
+This production AI-assisted product was designed for sales representatives preparing quotations for complex manufactured products.
+
+The primary workflow brought customer requests, CAD or specification documents, extracted product details, pricing assumptions and final human review into one connected experience.
+
+I led the UX design from established product requirements, translating that scope into information architecture, user flows, interaction patterns, high-fidelity interfaces and interactive prototypes.
+
+<Callout title="Production outcome">
+  The verified average turnaround changed from five working days in the manual process to approximately 15 minutes in production usage. The 15-minute figure covers the complete sales-representative workflow: request submission, AI-assisted result review, corrections and final approval.
+
+  The approximately 99.3% reduction is based on five eight-hour working days, or 2,400 minutes, compared with 15 minutes.
+</Callout>
 
 ## The challenge
 
-A quote can depend on product dimensions, material and board grade, flute, colors, quantity breaks, delivery location, timing, plant, and freight. When these inputs are spread across messages and documents, it is difficult to see whether a proposed price reflects the right request.
+Sales representatives previously worked across fragmented customer requests, emails, documents, specifications and spreadsheets. A quotation could depend on product dimensions, board grade, flute, colors, quantity breaks, manufacturing location, delivery timing and freight.
 
-The product goal was to help users generate accurate quotes in seconds. The interface therefore needed to make two things work together: the speed of an AI-assisted conversation and the care required to review a commercial proposal.
+The challenge was more than document generation. It was a commercial decision workflow that required incomplete information to be surfaced, technical specifications to remain visible, pricing assumptions to be explained and corrections to stay possible.
 
-## My role
+The manual process averaged five working days. A new interface needed to reduce that delay without encouraging the representative to trust or submit an unsupported recommendation.
 
-As a Specialist UX Designer, I designed the experience for the AI quote-generation workflow, including request intake, quote review, and pricing explanation.
+## My role and contribution
 
-## From request to review
+As **UX Design Lead — AI Quote Generation**, I led the UX design end to end.
 
-The experience starts with a flexible prompt rather than a long form. A user can describe the request or upload CAD/RFQ material, then continue the conversation as the quote takes shape. Recent quotes and quick stats provide recognizable ways back into ongoing work.
+- Designed the information architecture and navigation.
+- Designed user flows, wireframes and interaction patterns.
+- Created the complete high-fidelity UI.
+- Designed conversational AI interactions and assistant behavior.
+- Designed AI response, clarification and error-handling states.
+- Designed pricing explanations and transparency mechanisms.
+- Created interactive prototypes.
+- Collaborated with product managers, engineers and business stakeholders.
+- Contributed to usability testing and design validation.
 
-Once a proposal is available, the screen gives its specifications a dedicated place: product, dimensions, board grade, flute, colors, quantity options, destination, and requested date. Keeping these details visible beside the assistant response makes it easier to check that the quote corresponds to the request.
+My work translated established product requirements into implemented UX recommendations and production design solutions. I did not independently define the initial product discovery or business strategy.
 
-The pricing explanation adds context to the generated numbers. It shows the kinds of inputs behind a price—such as the paper index, make-ready and waste assumptions, freight lane, and contract tier—so the result is not just a figure in a chat bubble.
+## Designing the AI-assisted workflow
 
-<ImageGrid
-  columns={2}
-  images={[
-    {
-      src: "/casestudies/Quote%20generation/Smurfit%20Westrock%20AI%20Assist.png",
-      alt: "AI quote assistant with a message field for quote details or uploaded files",
-      caption: "A flexible request starts with customer, RFQ, or uploaded specification details.",
-    },
-    {
-      src: "/casestudies/Quote%20generation/Explain.png",
-      alt: "AI quote assistant showing quote specifications and an explanation of proposed pricing",
-      caption: "Specifications and pricing assumptions remain available for quote review.",
-    },
-  ]}
-/>
+The experience follows the same sequence used in production:
+
+1. The sales representative submits a customer request and supporting documents.
+2. The AI interprets the request and extracts product specifications.
+3. Missing or ambiguous information is surfaced through clarification questions.
+4. The AI calculates or recommends pricing.
+5. The interface explains the pricing components and assumptions.
+6. The sales representative reviews the result and makes corrections.
+7. The quote can be regenerated after revisions.
+8. The sales representative approves the final quote before submission or export.
 
 <Figure
-  src="/casestudies/Quote%20generation/show.png"
-  alt="AI quote assistant showing a generated quote conversation and customer account information"
-  caption="The assistant presents a proposed quote alongside its product and order details."
+  src="/casestudies/AI%20Quote%20Generation/request-intake.png"
+  alt="Anonymised request intake screen for a quote assistant"
+  caption="Request intake combines customer context, RFQ details and CAD or specification-file entry."
   size="large"
 />
 
-## Outcome
+## Key UX design decisions
 
-The design brings request intake, quote specifications, and explainable pricing into one workflow, supporting the product goal of generating accurate quotes in seconds while giving users a clear view of the details behind each proposal.
+### Make the AI interaction understandable
+
+The assistant uses a conversation as the starting point instead of presenting every technical field as a long form. This preserves flexibility while keeping extracted specifications available for review.
+
+### Surface missing information
+
+Clarification questions identify missing or ambiguous inputs before a complete proposal is presented. The interface keeps those questions close to the request and the working quote rather than hiding uncertainty in a technical response.
+
+### Separate extraction from approval
+
+Extracted specifications occupy a structured area beside the conversational experience. This gives the sales representative a direct way to verify product, dimensions, board grade, colors, quantities, destination and lead-time details.
+
+<Figure
+  src="/casestudies/AI%20Quote%20Generation/clarification.png"
+  alt="Anonymised clarification and account-context screen"
+  caption="Clarification questions connect missing inputs with account and quote context."
+  size="large"
+/>
+
+### Explain the commercial result
+
+The pricing view makes key assumptions visible: paper or material index, make-ready and waste, freight, and contract tier. The goal was to show why a recommendation exists rather than presenting a price without its commercial context.
+
+<Figure
+  src="/casestudies/AI%20Quote%20Generation/pricing-review.png"
+  alt="Anonymised quote specifications and pricing-assumption screen"
+  caption="Structured specifications and pricing assumptions support direct review."
+  size="large"
+/>
+
+### Keep commercial authority with the user
+
+The final quote remains under the sales representative’s control. Corrections are supported, the result can be regenerated, and approval remains explicit before the quote is submitted or exported.
+
+<Figure
+  src="/casestudies/AI%20Quote%20Generation/correction-review.png"
+  alt="Anonymised correction and final-approval review state"
+  caption="The review state keeps regeneration and final approval separate from AI assistance."
+  size="large"
+/>
+
+## Interaction and interface details
+
+The interface combines conversational request entry with structured quote review:
+
+- Request entry supports text and document input.
+- Clarification questions identify missing inputs.
+- Specifications remain visible while the assistant responds.
+- Pricing explanations use short, readable assumptions rather than a single unexplained figure.
+- Corrections return the representative to the quote review state.
+- Regeneration reflects revised inputs.
+- Approval and submission or export are explicit final actions.
+
+These screens are portfolio-safe anonymised presentations of the approved experience. Final approval and export states are represented at the workflow level where original sensitive evidence was not suitable for publication.
+
+## Production outcome
+
+The production workflow reduced the measured average quotation turnaround from five working days to approximately 15 minutes across observed production usage.
+
+The 15-minute figure includes the complete sales-representative workflow: submitting the request, reviewing the AI-generated result, making corrections and approving the quote. It does not mean every quote takes exactly 15 minutes.
+
+No additional adoption, revenue, cost or error metrics are included because verified evidence was not supplied for publication.
 
 ## Reflection
 
-AI can accelerate a quote, but it does not remove the need for a person to understand what is being proposed. Pairing the conversational assistant with structured specifications and a readable price explanation helps keep the generated result connected to the commercial details behind it.
+AI assistance in an enterprise commercial workflow should make a recommendation more understandable, not place final authority inside the model.
+
+This project demonstrates that human-AI interaction design can combine conversational flexibility with structured verification. Ambiguity must be visible, pricing context must remain inspectable, corrections must be straightforward and the person responsible for the commercial decision must retain the final approval step.

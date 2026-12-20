@@ -51,7 +51,7 @@ export default function ResumePage() {
               Product Design opportunities from 1 January 2027.
             </p>
             <a
-              href="/Abdul_Kaleem_Principal_UX_Product_Designer.pdf"
+              href="/Abdul_Kaleem_Specialist_UX_Designer.pdf"
               download
               className="mt-wide inline-flex min-h-control items-center justify-center gap-tight rounded-control bg-accent px-button-x py-button-y text-small font-medium text-accent-contrast transition-[filter] duration-motion ease-editorial hover:brightness-90"
             >

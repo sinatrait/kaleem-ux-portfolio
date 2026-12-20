@@ -26,7 +26,6 @@ export default async function Home() {
     name: "Abdul Kaleem",
     jobTitle: "Specialist UX Designer",
     url: SITE_URL.toString(),
-    image: new URL("/images/placeholder/portrait.svg", SITE_URL).toString(),
     email: "abdul.kaleem@gmail.com",
     sameAs: ["https://www.linkedin.com/in/abdulkaleem/"],
   };

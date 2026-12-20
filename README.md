@@ -75,5 +75,5 @@ sitemap use your real domain. If unset, the site uses
 ## Resume PDF
 
 The `/resume` page provides a download link to
-`public/Abdul_Kaleem_Principal_UX_Product_Designer.pdf`. Replace that file to
+`public/Abdul_Kaleem_Specialist_UX_Designer.pdf`. Replace that file to
 update the downloadable resume.

@@ -104,6 +104,9 @@ export default function AboutPage() {
                   and engineering teams to turn intricate business logic into
                   clear, scalable experiences.
                 </p>
+                <p>
+                  I&apos;m currently available for Senior, Staff, Lead and Principal-level opportunities in UX and Product Design.
+                </p>
               </div>
 
               <div className="mt-section">

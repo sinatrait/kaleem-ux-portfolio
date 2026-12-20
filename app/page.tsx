@@ -292,7 +292,7 @@ export default async function Home() {
               </ol>
             </div>
             <p className="mt-wide border-l-2 border-accent pl-step text-body-lg">
-              Available for new Senior, Staff, Lead and Principal-level UX / Product Design opportunities from 1 January 2027.
+              I&apos;m currently available for Senior, Staff, Lead and Principal-level opportunities in UX and Product Design.
             </p>
           </Reveal>
         </Container>
@@ -315,8 +315,7 @@ export default async function Home() {
               Let&apos;s make something meaningful.
             </h2>
             <p className="mt-tight text-body-lg text-text-muted">
-              Available for new Senior, Staff, Lead and Principal-level UX /
-              Product Design opportunities from 1 January 2027.
+              I&apos;m currently available for Senior, Staff, Lead and Principal-level opportunities in UX and Product Design.
             </p>
             <Link
               className={`${primaryLinkClass} mt-wide`}

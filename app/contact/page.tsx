@@ -46,8 +46,7 @@ export default function ContactPage() {
                 <span className="italic text-accent-text">worth using.</span>
               </h1>
               <p className="mt-wide max-w-reading text-body-lg text-text-muted">
-                I&apos;m available for new Senior, Staff, Lead and Principal-level
-                UX / Product Design opportunities from 1 January 2027.
+                I&apos;m currently available for Senior, Staff, Lead and Principal-level opportunities in UX and Product Design.
               </p>
             </div>
 

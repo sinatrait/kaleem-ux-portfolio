@@ -47,8 +47,7 @@ export default function ResumePage() {
               and analytics.
             </p>
             <p className="mt-wide border-l-2 border-accent pl-step text-body text-text">
-              Available for new Senior, Staff, Lead and Principal-level UX /
-              Product Design opportunities from 1 January 2027.
+              I&apos;m currently available for Senior, Staff, Lead and Principal-level opportunities in UX and Product Design.
             </p>
             <a
               href="/Abdul_Kaleem_Specialist_UX_Designer.pdf"

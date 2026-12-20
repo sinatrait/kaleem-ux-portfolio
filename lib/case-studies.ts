@@ -7,10 +7,17 @@ export type CaseStudyMetric = {
   value: string;
 };
 
+export type ProjectCategory =
+  | "Enterprise Employment"
+  | "Client Projects"
+  | "Independent & Owned Ventures";
+
 export type CaseStudy = {
   title: string;
   summary: string;
   slug: string;
+  category: ProjectCategory;
+  confidentiality: string;
   year: number | null;
   role: string;
   client: string;
@@ -47,6 +54,17 @@ function numberValue(value: unknown): number | null {
     return Number.isFinite(parsed) ? parsed : null;
   }
   return null;
+}
+
+function projectCategoryValue(value: unknown): ProjectCategory {
+  if (
+    value === "Enterprise Employment" ||
+    value === "Client Projects" ||
+    value === "Independent & Owned Ventures"
+  ) {
+    return value;
+  }
+  return "Enterprise Employment";
 }
 
 function slugFromFilename(filename: string) {
@@ -104,6 +122,11 @@ function normalizeCaseStudy(
     title,
     summary: stringValue(data.summary, "A short project summary will go here."),
     slug,
+    category: projectCategoryValue(data.category),
+    confidentiality: stringValue(
+      data.confidentiality,
+      "Confidentiality status to be confirmed",
+    ),
     year: numberValue(data.year),
     role: stringValue(data.role, ""),
     client: stringValue(data.client, ""),

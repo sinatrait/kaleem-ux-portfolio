@@ -8,11 +8,11 @@ export function generateMetadata(): Metadata {
     title: "Resume",
     alternates: { canonical: "/resume" },
     description:
-      "View or download Abdul Kaleem's resume: 15+ years of principal UX and product design across enterprise SaaS, AI-assisted workflows, and operational platforms.",
+      "View or download Abdul Kaleem's resume: 15+ years of specialist UX and product design across enterprise SaaS, AI-assisted workflows, and operational platforms.",
     openGraph: {
       title: "Resume | Abdul Kaleem",
       description:
-        "View or download Abdul Kaleem's resume: 15+ years of principal UX and product design across enterprise SaaS, AI-assisted workflows, and operational platforms.",
+        "View or download Abdul Kaleem's resume: 15+ years of specialist UX and product design across enterprise SaaS, AI-assisted workflows, and operational platforms.",
       type: "profile",
       url: new URL("/resume", SITE_URL),
       siteName: "Abdul Kaleem — UX Portfolio",
@@ -22,7 +22,7 @@ export function generateMetadata(): Metadata {
       card: "summary_large_image",
       title: "Resume | Abdul Kaleem",
       description:
-        "View or download Abdul Kaleem's resume: 15+ years of principal UX and product design across enterprise SaaS, AI-assisted workflows, and operational platforms.",
+        "View or download Abdul Kaleem's resume: 15+ years of specialist UX and product design across enterprise SaaS, AI-assisted workflows, and operational platforms.",
       images: ["/opengraph-image"],
     },
   };
@@ -38,13 +38,17 @@ export default function ResumePage() {
               Resume
             </p>
             <h1 className="mt-tight font-display text-title tracking-tight">
-              Principal UX / Product Designer
+              Specialist UX Designer
             </h1>
             <p className="mt-wide text-body-lg text-text-muted">
               15+ years designing enterprise SaaS platforms, data-intensive
               systems, and complex operational workflows. My recent work
               focuses on AI-assisted products across supply chain, finance,
               and analytics.
+            </p>
+            <p className="mt-wide border-l-2 border-accent pl-step text-body text-text">
+              Available for new Senior, Staff, Lead and Principal-level UX /
+              Product Design opportunities from 1 January 2027.
             </p>
             <a
               href="/Abdul_Kaleem_Principal_UX_Product_Designer.pdf"

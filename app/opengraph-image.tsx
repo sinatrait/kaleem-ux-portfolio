@@ -17,8 +17,8 @@ export default function OpenGraphImage() {
           height: "100%",
           alignItems: "center",
           justifyContent: "center",
-          backgroundColor: "white",
-          color: "black",
+          backgroundColor: "#F7F5EF",
+          color: "#171816",
           padding: "80px",
         }}
       >
@@ -29,12 +29,12 @@ export default function OpenGraphImage() {
             height: "100%",
             flexDirection: "column",
             justifyContent: "space-between",
-            border: "2px solid black",
+            border: "2px solid #DDD9CF",
             padding: "56px",
           }}
         >
           <div style={{ fontSize: 28, letterSpacing: 4 }}>
-            UX &amp; PRODUCT DESIGN
+            ENTERPRISE UX &amp; PRODUCT DESIGN
           </div>
           <div
             style={{
@@ -48,7 +48,7 @@ export default function OpenGraphImage() {
           >
             <span>Abdul Kaleem</span>
             <span style={{ fontSize: 36, fontWeight: 400, letterSpacing: 0 }}>
-              Principal UX / Product Designer
+              Specialist UX Designer
             </span>
           </div>
         </div>

@@ -10,11 +10,11 @@ export function generateMetadata(): Metadata {
     title: "Contact",
     alternates: { canonical: "/contact" },
     description:
-      "Contact Abdul Kaleem about principal UX and product design opportunities, enterprise SaaS, or AI-assisted workflows.",
+      "Contact Abdul Kaleem about Senior, Staff, Lead or Principal-level UX and product design opportunities, enterprise SaaS, or AI-assisted workflows.",
     openGraph: {
       title: "Contact | Abdul Kaleem",
       description:
-        "Contact Abdul Kaleem about principal UX and product design opportunities, enterprise SaaS, or AI-assisted workflows.",
+        "Contact Abdul Kaleem about Senior, Staff, Lead or Principal-level UX and product design opportunities.",
       type: "website",
       url: new URL("/contact", SITE_URL),
       siteName: "Abdul Kaleem — UX Portfolio",
@@ -24,7 +24,7 @@ export function generateMetadata(): Metadata {
       card: "summary_large_image",
       title: "Contact | Abdul Kaleem",
       description:
-        "Contact Abdul Kaleem about principal UX and product design opportunities, enterprise SaaS, or AI-assisted workflows.",
+        "Contact Abdul Kaleem about Senior, Staff, Lead or Principal-level UX and product design opportunities.",
       images: ["/opengraph-image"],
     },
   };
@@ -46,8 +46,8 @@ export default function ContactPage() {
                 <span className="italic text-accent-text">worth using.</span>
               </h1>
               <p className="mt-wide max-w-reading text-body-lg text-text-muted">
-                I&apos;d love to hear about a specific product challenge,
-                research question, or collaboration you have in mind.
+                I&apos;m available for new Senior, Staff, Lead and Principal-level
+                UX / Product Design opportunities from 1 January 2027.
               </p>
             </div>
 

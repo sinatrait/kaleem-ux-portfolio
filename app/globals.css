@@ -3,10 +3,10 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --color-accent-option-a: #8a6a32;
+  --color-accent-option-a: #2457c5;
   --color-accent-option-b: #8a4f39;
   --color-accent-option-c: #4d6688;
-  --color-accent-text-a: #74571f;
+  --color-accent-text-a: #2457c5;
   --color-accent-text-b: #8a4f39;
   --color-accent-text-c: #4d6688;
   --color-accent-text-a-dark: #d6bd83;
@@ -85,11 +85,11 @@
 :root,
 .theme-preview-light {
   color-scheme: light;
-  --surface: #fafaf8;
-  --surface-raised: #ffffff;
-  --text: #0d0d0d;
-  --text-muted: #6b6760;
-  --border: #e8e6e1;
+  --surface: #f7f5ef;
+  --surface-raised: #fffefa;
+  --text: #171816;
+  --text-muted: #68738a;
+  --border: #ddd9cf;
 }
 
 :root.dark,

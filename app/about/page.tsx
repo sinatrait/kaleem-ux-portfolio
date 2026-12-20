@@ -34,7 +34,7 @@ const experience = [
   {
     role: "Specialist UX Designer",
     company: "SOULAX (formerly Citridot Solutions)",
-    years: "June 2024 — Present",
+    years: "June 2024 — 31 December 2026",
     highlights:
       "AI-assisted work across predictive analytics, trailer inventory, quote generation, lien registration and search, and inspection dashboards.",
   },
@@ -93,7 +93,7 @@ export default function AboutPage() {
               </h1>
               <div className="mt-wide space-y-step text-body-lg leading-relaxed text-text-muted">
                 <p>
-                  I&apos;m Abdul Kaleem, a Principal UX and Product Designer
+                  I&apos;m Abdul Kaleem, a Specialist UX Designer
                   with 15+ years of experience creating enterprise SaaS
                   platforms, data-intensive products, and complex operational
                   workflows.

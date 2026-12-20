@@ -24,7 +24,7 @@ export default async function Home() {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Abdul Kaleem",
-    jobTitle: "Principal UX / Product Designer",
+    jobTitle: "Specialist UX Designer",
     url: SITE_URL.toString(),
     image: new URL("/images/placeholder/portrait.svg", SITE_URL).toString(),
     email: "abdul.kaleem@gmail.com",
@@ -44,20 +44,19 @@ export default async function Home() {
         <Container>
           <Reveal className="max-w-[62rem]">
             <div className="mb-wide flex flex-wrap items-center gap-tight text-caption font-medium uppercase tracking-wide text-text-muted">
-              <span>Principal UX / Product Designer</span>
+              <span>Specialist UX Designer</span>
               <span aria-hidden="true" className="h-px w-8 bg-accent" />
               <span>15+ Years Experience</span>
             </div>
             <h1 className="font-display text-display font-light leading-[0.98] tracking-tight">
-              Designing systems
+              Senior UX for
               <br />
-              <span className="italic text-accent-text">that make complexity</span>
-              <br />
-              feel effortless.
+              <span className="italic text-accent-text">complex enterprise systems.</span>
             </h1>
             <p className="mt-wide max-w-prose text-body-lg text-text-muted">
-              I design enterprise AI and SaaS experiences that make complex
-              workflows clear and actionable for the people who depend on them.
+              I design intuitive experiences for complex enterprise products,
+              transforming intricate workflows, data and AI-driven capabilities
+              into meaningful, scalable solutions.
             </p>
             <div className="mt-wide flex flex-wrap gap-tight">
               <Link className={primaryLinkClass} href="#work">
@@ -104,48 +103,43 @@ export default async function Home() {
           <Reveal className="grid gap-wide md:grid-cols-[1fr_2fr] md:items-end">
             <div>
               <p className="text-caption font-medium uppercase tracking-wide text-accent-text">
-                My process
+                Practice
               </p>
               <h2
                 id="process-heading"
                 className="mt-tight font-display text-heading tracking-tight"
               >
-                Thoughtful work, from first question to shipped product.
+                Enterprise complexity, made understandable.
               </h2>
             </div>
             <p className="max-w-reading text-body-lg text-text-muted">
-              I adapt the process to each team and challenge, bringing people
-              together to understand the problem, explore ideas, and deliver
-              useful solutions.
+              I work across product strategy, interaction design and systems
+              thinking to help teams make difficult workflows feel clear,
+              consistent and actionable.
             </p>
           </Reveal>
 
-          <ol className="mt-wide grid gap-step sm:grid-cols-2 lg:grid-cols-5">
+          <ol className="mt-wide grid gap-step sm:grid-cols-2 lg:grid-cols-4">
             {[
               {
-                title: "Research",
+                title: "Enterprise UX",
                 description:
-                  "Understand people, their needs, and the context around the problem.",
+                  "Design for operational roles, organizational constraints and high-consequence decisions.",
               },
               {
-                title: "Ideation",
+                title: "AI-assisted systems",
                 description:
-                  "Explore possibilities and shape promising ideas with the team.",
+                  "Make agentic and predictive capabilities understandable, controllable and useful.",
               },
               {
-                title: "Design",
+                title: "Data & interaction",
                 description:
-                  "Turn ideas into clear flows, wireframes, and visual concepts.",
+                  "Shape dense information, complex flows and repeatable interaction patterns.",
               },
               {
-                title: "Testing",
+                title: "Design systems",
                 description:
-                  "Gather feedback, learn what works, and refine the experience.",
-              },
-              {
-                title: "Delivery",
-                description:
-                  "Partner with engineering to bring the solution into the product.",
+                  "Create coherent foundations that help product teams scale quality across a platform.",
               },
             ].map((step, index) => (
               <li key={step.title}>
@@ -154,7 +148,7 @@ export default async function Home() {
                   style={{ animationDelay: `${index * 80}ms` }}
                 >
                   <p className="text-caption font-medium uppercase tracking-wide text-accent-text">
-                    Step {String(index + 1).padStart(2, "0")}
+                    Capability {String(index + 1).padStart(2, "0")}
                   </p>
                   <h3 className="mt-tight font-display text-subheading">
                     {step.title}
@@ -270,6 +264,41 @@ export default async function Home() {
         </Container>
       </Section>
 
+      <Section aria-labelledby="career-heading">
+        <Container>
+          <Reveal>
+            <div className="grid gap-wide md:grid-cols-[1fr_2fr]">
+              <div>
+                <p className="text-caption font-medium uppercase tracking-wide text-accent-text">
+                  Career
+                </p>
+                <h2 id="career-heading" className="mt-tight font-display text-heading tracking-tight">
+                  15+ years across enterprise products.
+                </h2>
+              </div>
+              <ol className="divide-y divide-border border-y border-border">
+                {[
+                  ["SOULAX", "June 2024 — 31 December 2026", "Agentic AI and enterprise workflow design"],
+                  ["Persistent Systems", "May 2020 — June 2024", "Kyndryl and enterprise client platforms"],
+                  ["Actifio", "November 2010 — May 2020", "Enterprise SaaS backup and disaster recovery"],
+                ].map(([company, period, scope]) => (
+                  <li key={company} className="grid gap-tight py-step sm:grid-cols-[1fr_1fr]">
+                    <div>
+                      <h3 className="text-body font-medium">{company}</h3>
+                      <p className="mt-tight text-small text-text-muted">{scope}</p>
+                    </div>
+                    <p className="text-small text-text-muted sm:text-right">{period}</p>
+                  </li>
+                ))}
+              </ol>
+            </div>
+            <p className="mt-wide border-l-2 border-accent pl-step text-body-lg">
+              Available for new Senior, Staff, Lead and Principal-level UX / Product Design opportunities from 1 January 2027.
+            </p>
+          </Reveal>
+        </Container>
+      </Section>
+
       <Section
         id="contact"
         aria-labelledby="contact-heading"
@@ -287,8 +316,8 @@ export default async function Home() {
               Let&apos;s make something meaningful.
             </h2>
             <p className="mt-tight text-body-lg text-text-muted">
-              I&apos;m open to conversations about enterprise UX, AI-assisted
-              products, and complex workflow design.
+              Available for new Senior, Staff, Lead and Principal-level UX /
+              Product Design opportunities from 1 January 2027.
             </p>
             <Link
               className={`${primaryLinkClass} mt-wide`}

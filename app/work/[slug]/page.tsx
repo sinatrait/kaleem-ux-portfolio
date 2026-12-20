@@ -111,6 +111,10 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
               {caseStudy.summary}
             </p>
             <dl className="mt-wide grid grid-cols-2 gap-step border-y border-border py-step sm:grid-cols-3">
+              <div>
+                <dt className="text-caption text-text-muted">Project type</dt>
+                <dd className="mt-tight text-small">{caseStudy.category}</dd>
+              </div>
               {caseStudy.client && (
                 <div>
                   <dt className="text-caption text-text-muted">Client</dt>
@@ -142,6 +146,9 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                 ))}
               </ul>
             )}
+            <p className="mt-wide border-l-2 border-accent pl-step text-small text-text-muted">
+              {caseStudy.confidentiality}
+            </p>
           </div>
         </Container>
       </Section>

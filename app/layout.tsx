@@ -38,16 +38,16 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   title: {
-    default: "Abdul Kaleem — UX Portfolio",
+    default: "Abdul Kaleem — Specialist UX Designer",
     template: "%s | Abdul Kaleem",
   },
   description:
-    "Portfolio of Abdul Kaleem, Principal UX / Product Designer with 15+ years creating enterprise SaaS, AI-assisted workflows, and data-intensive products.",
+    "Portfolio of Abdul Kaleem, Specialist UX Designer with 15+ years of experience in enterprise UX, agentic AI, complex SaaS platforms and data-intensive products.",
   openGraph: {
     type: "website",
-    title: "Abdul Kaleem — UX Portfolio",
+    title: "Abdul Kaleem — Specialist UX Designer",
     description:
-      "Portfolio of Abdul Kaleem, Principal UX / Product Designer with 15+ years creating enterprise SaaS, AI-assisted workflows, and data-intensive products.",
+      "Portfolio of Abdul Kaleem, Specialist UX Designer with 15+ years of experience in enterprise UX, agentic AI, complex SaaS platforms and data-intensive products.",
     siteName: "Abdul Kaleem — UX Portfolio",
     locale: "en_US",
     url: SITE_URL,
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Abdul Kaleem — UX Portfolio",
     description:
-      "Portfolio of Abdul Kaleem, Principal UX / Product Designer with 15+ years creating enterprise SaaS, AI-assisted workflows, and data-intensive products.",
+      "Portfolio of Abdul Kaleem, Specialist UX Designer with 15+ years creating enterprise SaaS, AI-assisted workflows, and data-intensive products.",
     images: ["/opengraph-image"],
   },
 };

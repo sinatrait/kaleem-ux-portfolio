@@ -13,7 +13,7 @@ export default function Footer() {
           Abdul Kaleem
         </Link>
         <p className="text-caption uppercase tracking-wide">
-          Principal UX / Product Designer
+          Specialist UX Designer
         </p>
         <nav
           aria-label="Footer navigation"

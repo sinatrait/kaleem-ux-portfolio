@@ -50,8 +50,10 @@ export async function generateMetadata({
       description: caseStudy.summary,
       images: [
         {
-          url: caseStudy.coverImage,
-          alt: caseStudy.coverAlt,
+          url: "/opengraph-image",
+          width: 1200,
+          height: 630,
+          alt: "Abdul Kaleem — Senior UX for Complex Enterprise Systems",
         },
       ],
     },
@@ -59,7 +61,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: caseStudy.title,
       description: caseStudy.summary,
-      images: [new URL(caseStudy.coverImage, SITE_URL)],
+      images: [new URL("/opengraph-image", SITE_URL)],
     },
   };
 }
